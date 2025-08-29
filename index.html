@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Services</title>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+    <div class="main-container">
+        <!-- Header -->
+         <header class="header">
+            <div class="header-content">
+                <div class="logo-section">
+                    <img src="./assets/logo.png" alt=""/>
+                    <img src="./assets/Emergency Service.svg" alt="" class="emergency-service-logo"/>
+                </div>
+
+                <div class="header-actions">
+                    <button class="header-btn btn-light">
+                        0
+                        <img src="./assets/heart.png" alt="" width="24" height="24"/>
+                    </button>
+
+                    <button class="header-btn btn-light">
+                        100
+                        <img src="./assets/coin.png" alt="" width="20" height="20"/>
+                    </button>
+
+                    <button class="header-btn btn-primary">2 Copy</button>
+
+                </div>
+            </div>
+         </header>
+
+         <!-- Hero Section -->
+          <section class="hero-section">
+            <div class="hero-content">
+                <img src="./assets/logo-dark.png" alt="" class="hero-logo">
+                <h1 class="hero-title">Emergency Service Directory</h1>
+                <p class="hero-subtitle">Government Emergency Services at Your Fingertip – A Project by  Government of the People’s Republic of Bangladesh</p>
+            </div>
+          </section>
+
+          <!-- Main Content -->
+        <div class="content-wrapper">
+            <div class="services-grid">
+                <!-- National Emergency -->
+                <div class="service-card">
+
+                    <div class="card-header">
+
+                        <div class="service-icon icon-red">
+                            <img src="./assets/emergency.png" alt="Emergency Icon" width="32" height="32" />
+                        </div>
+                        <img src="./assets/img_heart.svg" alt="Favorite" class="heart-icon" />
+                    </div>
+
+                    <div class="card-content">
+
+                        <div class="service-info">
+                            <h3 class="service-title">National Emergency Number</h3>
+                            <p class="service-subtitle">National Emergency</p>
+                        </div>
+
+                        <div class="contact-info">
+                            <div class="contact-number">999</div>
+                            <span class="service-tag">All</span>
+                        </div>
+
+                        <div class="action-buttons">
+                            <button class="action-btn btn-copy" onclick="copyNumber('999')">
+                                <img src="./assets/copy.svg" alt="Copy" class="btn-icon" />
+                                Copy
+                            </button>
+
+                            <button class="action-btn btn-call" onclick="callNumber('999')">
+                                <img src="./assets/img_call.svg" alt="Call" class="btn-icon"/>
+                                Call
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Police -->
+                <div class="service-card">
+
+                    <div class="card-header">
+                        <div class="service-icon icon-blue">
+                            <img src="./assets/police.png" alt="Police Icon" width="32" height="32" />
+                        </div>
+                        <img src="./assets/img_heart.svg" alt="Favorite" class="heart-icon" />
+                    </div>
+
+                    <div class="card-content">
+                        <div class="service-info">
+                            <h3 class="service-title">Police Helpline Number</h3>
+                            <p class="service-subtitle">Police</p>
+                        </div>
+
+                        <div class="contact-info">
+                            <div class="contact-number">999</div>
+                            <span class="service-tag">Police</span>
+                        </div>
+
+                        <div class="action-buttons">
+                            <button class="action-btn btn-copy" onclick="copyNumber('999')">
+                                <img src="./assets/copy.svg" alt="Copy" class="btn-icon" />
+                                Copy
+                            </button>
+
+                            <button class="action-btn btn-call" onclick="callNumber('999')">
+                                <img src="./assets/img_call.svg" alt="Call" class="btn-icon"/>
+                                Call
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <!-- Fire Service -->
+                 <div class="service-card">
+
+                    <div class="card-header">
+                        <div class="service-icon icon-red">
+                            <img src="./assets/fire-service.png" alt="Fire Service Icon" width="32" height="32" />
+                        </div>
+                        <img src="./assets/img_heart.svg" alt="Favorite" class="heart-icon" />
+                    </div>
+
+                    <div class="card-content">
+                        <div class="service-info">
+                            <h3 class="service-title">Fire Service Number</h3>
+                            <p class="service-subtitle">Fire Service</p>
+                        </div>
+
+                        <div class="contact-info">
+                            <div class="contact-number">999</div>
+                            <span class="service-tag">Fire</span>
+                        </div>
+
+                        <div class="action-buttons">
+                            <button class="action-btn btn-copy" onclick="copyNumber('999')">
+                                <img src="./assets/copy.svg" alt="Copy" class="btn-icon" />
+                                Copy
+                            </button>
+
+                            <button class="action-btn btn-call" onclick="callNumber('999')">
+                                <img src="./assets/img_call.svg" alt="Call" class="btn-icon"/>
+                                Call
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Ambulance -->
+
+                <div class="service-card">
+
+                    <div class="card-header">
+                        <div class="service-icon icon-red">
+                            <img src="./assets/ambulance.png" alt="Ambulance Icon" width="32" height="32" />
+                        </div>
+                        <img src="./assets/img_heart.svg" alt="Favorite" class="heart-icon" />
+                    </div>
+
+                    <div class="card-content">
+                        <div class="service-info">
+                            <h3 class="service-title">Ambulance Service</h3>
+                            <p class="service-subtitle">Ambulance</p>
+                        </div>
+
+                        <div class="contact-info">
+                            <div class="contact-number">1994-999999</div>
+                            <span class="service-tag">Health</span>
+                        </div>
+
+                        <div class="action-buttons">
+                            <button class="action-btn btn-copy" onclick="copyNumber('1994-999999')">
+                                <img src="./assets/copy.svg" alt="Copy" class="btn-icon" />
+                                Copy
+                            </button>
+
+                            <button class="action-btn btn-call" onclick="callNumber('1994-999999')">
+                                <img src="./assets/img_call.svg" alt="Call" class="btn-icon"/>
+                                Call
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Women & Child Helpline -->
+
+                <div class="service-card">
+
+                    <div class="card-header">
+                        <div class="service-icon icon-red">
+                            <img src="./assets/emergency.png" alt="" width="32" height="32" />
+                        </div>
+                        <img src="./assets/img_heart.svg" alt="Favorite" class="heart-icon" />
+                    </div>
+
+                    <div class="card-content">
+                        <div class="service-info">
+                            <h3 class="service-title">Women & Child Helpline</h3>
+                            <p class="service-subtitle">Women & Child Helpline</p>
+                        </div>
+
+                        <div class="contact-info">
+                            <div class="contact-number">109</div>
+                            <span class="service-tag">Help</span>
+                        </div>
+
+                        <div class="action-buttons">
+                            <button class="action-btn btn-copy" onclick="copyNumber('109')">
+                                <img src="./assets/copy.svg" alt="Copy" class="btn-icon" />
+                                Copy
+                            </button>
+
+                            <button class="action-btn btn-call" onclick="callNumber('109')">
+                                <img src="./assets/img_call.svg" alt="Call" class="btn-icon"/>
+                                Call
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Anti-Coruption Helpline -->
+                 <div class="service-card">
+
+                    <div class="card-header">
+                        <div class="service-icon icon-red">
+                            <img src="./assets/emergency.png" alt="" width="32" height="32" />
+                        </div>
+                        <img src="./assets/img_heart.svg" alt="Favorite" class="heart-icon" />
+                    </div>
+
+                    <div class="card-content">
+                        <div class="service-info">
+                            <h3 class="service-title">Anti-Corruption Helpline</h3>
+                            <p class="service-subtitle">Anti-Corruption</p>
+                        </div>
+
+                        <div class="contact-info">
+                            <div class="contact-number">106</div>
+                            <span class="service-tag">Govt.</span>
+                        </div>
+
+                        <div class="action-buttons">
+                            <button class="action-btn btn-copy" onclick="copyNumber('106')">
+                                <img src="./assets/copy.svg" alt="Copy" class="btn-icon" />
+                                Copy
+                            </button>
+
+                            <button class="action-btn btn-call" onclick="callNumber('106')">
+                                <img src="./assets/img_call.svg" alt="Call" class="btn-icon"/>
+                                Call
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Electricity Helpline -->
+                 <div class="service-card">
+
+                    <div class="card-header">
+                        <div class="service-icon icon-red">
+                            <img src="./assets/emergency.png" alt="" width="32" height="32" />
+                        </div>
+                        <img src="./assets/img_heart.svg" alt="Favorite" class="heart-icon" />
+                    </div>
+
+                    <div class="card-content">
+                        <div class="service-info">
+                            <h3 class="service-title">Electricity Helpline</h3>
+                            <p class="service-subtitle">Electricity Outage</p>
+                        </div>
+
+                        <div class="contact-info">
+                            <div class="contact-number">16216</div>
+                            <span class="service-tag">Electricity</span>
+                        </div>
+
+                        <div class="action-buttons">
+                            <button class="action-btn btn-copy" onclick="copyNumber('16216')">
+                                <img src="./assets/copy.svg" alt="Copy" class="btn-icon" />
+                                Copy
+                            </button>
+
+                            <button class="action-btn btn-call" onclick="callNumber('16216')">
+                                <img src="./assets/img_call.svg" alt="Call" class="btn-icon"/>
+                                Call
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Brac Helpline -->
+                 <div class="service-card">
+
+                    <div class="card-header">
+                        <div class="service-icon icon-red">
+                            <img src="./assets/emergency.png" alt="" width="32" height="32" />
+                        </div>
+                        <img src="./assets/img_heart.svg" alt="Favorite" class="heart-icon" />
+                    </div>
+
+                    <div class="card-content">
+                        <div class="service-info">
+                            <h3 class="service-title">Brac Helpline</h3>
+                            <p class="service-subtitle">Brac</p>
+                        </div>
+
+                        <div class="contact-info">
+                            <div class="contact-number">16445</div>
+                            <span class="service-tag">NGO</span>
+                        </div>
+
+                        <div class="action-buttons">
+                            <button class="action-btn btn-copy" onclick="copyNumber('16445')">
+                                <img src="./assets/copy.svg" alt="Copy" class="btn-icon" />
+                                Copy
+                            </button>
+
+                            <button class="action-btn btn-call" onclick="callNumber('16445')">
+                                <img src="./assets/img_call.svg" alt="Call" class="btn-icon"/>
+                                Call
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bangladesh Railway Helpline  -->
+                <div class="service-card">
+
+                    <div class="card-header">
+                        <div class="service-icon icon-red">
+                            <img src="./assets/emergency.png" alt="" width="32" height="32" />
+                        </div>
+                        <img src="./assets/img_heart.svg" alt="Favorite" class="heart-icon" />
+                    </div>
+
+                    <div class="card-content">
+                        <div class="service-info">
+                            <h3 class="service-title">Bangladesh Railway Helpline </h3>
+                            <p class="service-subtitle">Bangladesh Railway</p>
+                        </div>
+
+                        <div class="contact-info">
+                            <div class="contact-number">163</div>
+                            <span class="service-tag">Travel</span>
+                        </div>
+
+                        <div class="action-buttons">
+                            <button class="action-btn btn-copy" onclick="copyNumber('163')">
+                                <img src="./assets/copy.svg" alt="Copy" class="btn-icon" />
+                                Copy
+                            </button>
+
+                            <button class="action-btn btn-call" onclick="callNumber('163')">
+                                <img src="./assets/img_call.svg" alt="Call" class="btn-icon"/>
+                                Call
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            
+            
+            
+            <!-- Side Bar -->
+             <aside class="sidebar">
+                <div class="sidebar-header">
+                    <div class="sidebar-title">
+                        <img src="./assets/clock.svg" alt="Clock"
+                        width="21.5" height="21.5"/>
+                        <h3>Call History</h3> 
+                    </div>
+                    <button class="clear-btn" onclick="clearHistory()">Clear</button>
+                </div>
+
+                <div class="history-list" id="historyList">
+                    <div class="history-item">
+                        <div class="history-info">
+                            <div class="history-service">Fire Service Number</div>
+                            <div class="history-number">999</div>
+                        </div>
+                        <div class="history-time">11:36:58 AM</div>
+                    </div>
+
+                    <div class="history-item">
+                        <div class="history-info">
+                            <div class="history-service">National Emergency Number</div>
+                            <div class="history-number">1994-999999</div>
+                        </div>
+                        <div class="history-time">11:36:58 AM</div>
+                    </div>
+
+                    
+                    <div class="history-item">
+                        <div class="history-info">
+                            <div class="history-service">Fire Service Number</div>
+                            <div class="history-number">999</div>
+                        </div>
+                        <div class="history-time">11:36:58 AM</div>
+                    </div>
+
+                    
+                    <div class="history-item">
+                        <div class="history-info">
+                            <div class="history-service">Bangladesh Railway Helpline</div>
+                            <div class="history-number">999</div>
+                        </div>
+                        <div class="history-time">11:36:58 AM</div>
+                    </div>
+
+                    <div class="history-list" id="historyList">
+                    <div class="history-item">
+                        <div class="history-info">
+                            <div class="history-service">Fire Service Number</div>
+                            <div class="history-number">999</div>
+                        </div>
+                        <div class="history-time">11:36:58 AM</div>
+                    </div>
+
+                    <div class="history-list" id="historyList">
+                    <div class="history-item">
+                        <div class="history-info">
+                            <div class="history-service">Anti-Corruption Helpline</div>
+                            <div class="history-number">999</div>
+                        </div>
+                        <div class="history-time">11:36:58 AM</div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <script>
+        function copyNumber(number) {
+            navigator.clipboard.writeText(number).then(function() {
+                alert('Number copied: ' + number);
+            }).catch(function(err) {
+                console.error('Could not copy text: ', err);
+            });
+        }
+
+        function callNumber(number) {
+            // Add to call history
+            addToHistory(getServiceName(number), number);
+            
+            // Simulate call (in real app, this would initiate a call)
+            alert('Calling: ' + number);
+        }
+
+        function getServiceName(number) {
+            const serviceMap = {
+                '999': 'National Emergency Number',
+                '109': 'Women & Child Helpline',
+                '106': 'Anti-Corruption Helpline',
+                '1994-999999': 'Ambulance Service',
+                '16216': 'Electricity Helpline',
+                '16445': 'Brac Helpline',
+                '163': 'Bangladesh Railway Helpline'
+            };
+            return serviceMap[number] || 'Unknown Service';
+        }
+
+        function addToHistory(serviceName, number) {
+            const historyList = document.getElementById('historyList');
+            const currentTime = new Date().toLocaleTimeString('en-US', {
+                hour12: true,
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit'
+            });
+
+            const historyItem = document.createElement('div');
+            historyItem.className = 'history-item';
+            historyItem.innerHTML = `
+                <div class="history-info">
+                    <div class="history-service">${serviceName}</div>
+                    <div class="history-number">${number}</div>
+                </div>
+                <div class="history-time">${currentTime}</div>
+            `;
+
+            historyList.insertBefore(historyItem, historyList.firstChild);
+
+            // Keep only the latest 10 items
+            while (historyList.children.length > 10) {
+                historyList.removeChild(historyList.lastChild);
+            }
+        }
+
+        function clearHistory() {
+            const historyList = document.getElementById('historyList');
+            historyList.innerHTML = '';
+        }
+    </script>
+                        
+    
+    
+    
+    
+    
+    
+    </body>
+    </html>
+
+
+
+                
+                
+
+
+
+                
+    
