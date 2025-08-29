@@ -134,11 +134,14 @@ body{
     flex: 1;
 }
 
-.services-card{
+.service-card{
     background-color: white;
     border-radius: 12px;
-    padding: 24px;
+    padding: 4px;
     box-shadow: 0px 2px 3px #00000026;
+    min-height: 400px;
+    position: relative;
+    border: 2px;
 
 }
 
@@ -229,6 +232,8 @@ body{
 .action-buttons{
     display: flex;
     gap: 8px;
+    position: absolute;
+    bottom: 10px;
 }
 
 .action-btn{
